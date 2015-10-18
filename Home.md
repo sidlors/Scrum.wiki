@@ -6,7 +6,7 @@
 
 Una metodología ágil para desarrollar productos y servicios innovadores.
 
-<iframe src="https://player.vimeo.com/video/142796957" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe> <p><a href="https://vimeo.com/142796957">01.Qu&eacute; es SCRUM</a> from <a href="https://vimeo.com/sidlors">Juan Perez Jolote</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+
 
 ###¿Dónde se aplica?
 
