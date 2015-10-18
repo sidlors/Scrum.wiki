@@ -6,7 +6,7 @@
 
 Una metodología ágil para desarrollar productos y servicios innovadores.
 
-
+![](https://s-media-cache-ak0.pinimg.com/originals/26/cb/33/26cb3316f623f40609692a44dd96a66b.jpg)
 
 ###¿Dónde se aplica?
 
