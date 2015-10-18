@@ -16,7 +16,7 @@ Una metodología ágil para desarrollar productos y servicios innovadores.
 - Servicios
 
 
-[![ScreenShot](http://snag.gy/00NHs.jpg)](https://vimeo.com/142796957)
+[![ScreenShot](http://snag.gy/c3EYv.jpg)](https://vimeo.com/142796957)
 
 ###Sistema de trabajo en paralelo
 
