@@ -1,0 +1,1 @@
+![](http://metodologiascrum.readthedocs.org/en/latest/_images/scrumlogo.png)
